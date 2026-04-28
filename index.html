@@ -1,4 +1,5 @@
 <!doctype html>
+
 <html lang="en">
 <head>
     <meta charset="utf-8" />
@@ -10,10 +11,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg: #f8f9fa; /* Lighter background */
-            --text: #13296d; /* Dark gray */
+            --bg: #f8f9fa;
+            --text: #13296d;
             --muted: #6c757d;
-            --accent: #13296d; /* A nice blue */
+            --accent: #13296d;
             --accent-hover: #0056b3;
             --card-bg: #ffffff;
             --card-radius: 16px;
@@ -22,422 +23,432 @@
             --transition: all 0.3s ease;
         }
 
-        * {
-            box-sizing: border-box;
-        }
+```
+    * { box-sizing: border-box; }
 
-        body {
-            margin: 0;
-            font-family: 'Roboto', sans-serif;
-            background: #cedafa;
-            color: #13296d;
-            -webkit-font-smoothing: antialiased;
-            overflow-x: hidden;
-        }
+    body {
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+        background: #cedafa;
+        color: #13296d;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+    }
 
-        .container {
-            max-width: 1280px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
+    .container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 24px;
+    }
 
-        /* --- Header --- */
-        header {
-            background: var(--card-bg);
-            padding: 16px 24px;
-            border-bottom: 1px solid #e9ecef;
-            box-shadow: var(--header-shadow);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        .header-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-        .logo {
-            width: 48px;
-            height: 48px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            background: linear-gradient(135deg, var(--accent), #004d99);
-            color: #fff;
-            font-weight: 700;
-            font-family: 'Playfair Display', serif;
-            font-size: 24px;
-            overflow: hidden; /* Ensures image stays within bounds */
-        }
-        .logo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover; /* Ensures image fills the container */
-        }
-        .brand h1 {
-            margin: 0;
-            font-size: 20px;
-            color: var(--text);
-        }
-        nav {
-            display: flex;
-            gap: 20px;
-        }
-        nav a {
-            color: var(--muted);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color var(--transition);
-        }
-        nav a:hover {
-            color: var(--accent);
-        }
-        .header-cta {
-            display: flex;
-            gap: 10px;
-        }
-        .btn {
-            padding: 10px 20px;
-            border-radius: 10px;
-            text-decoration: none;
-            font-weight: 500;
-            transition: var(--transition);
-            white-space: nowrap;
-        }
-        .btn.primary {
-            background: #13296d;
-            color: #fff;
-            border: 1px solid #0e1b40;
-        }
-        .btn.primary:hover {
-            background: #0e1b40;
-            border-color: var(--accent-hover);
-        }
-        .btn.ghost {
-            background: transparent;
-            border: 1px solid #ced4da;
-            color: var(--accent);
-        }
-        .btn.ghost:hover {
-            border-color: var(--accent);
-            color: var(--accent-hover);
-        }
+    /* --- Header --- */
+    header {
+        background: var(--card-bg);
+        padding: 16px 24px;
+        border-bottom: 1px solid #e9ecef;
+        box-shadow: var(--header-shadow);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    .logo {
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        background: linear-gradient(135deg, var(--accent), #004d99);
+        color: #fff;
+        font-weight: 700;
+        font-family: 'Playfair Display', serif;
+        font-size: 24px;
+        overflow: hidden;
+    }
+    .logo img { width: 100%; height: 100%; object-fit: cover; }
+    .brand h1 { margin: 0; font-size: 20px; color: var(--text); }
+    nav { display: flex; gap: 20px; }
+    nav a {
+        color: var(--muted);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color var(--transition);
+    }
+    nav a:hover { color: var(--accent); }
+    .header-cta { display: flex; gap: 10px; }
+    .btn {
+        padding: 10px 20px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: var(--transition);
+        white-space: nowrap;
+    }
+    .btn.primary {
+        background: #13296d;
+        color: #fff;
+        border: 1px solid #0e1b40;
+    }
+    .btn.primary:hover { background: #0e1b40; border-color: var(--accent-hover); }
+    .btn.ghost {
+        background: transparent;
+        border: 1px solid #ced4da;
+        color: var(--accent);
+    }
+    .btn.ghost:hover { border-color: var(--accent); color: var(--accent-hover); }
 
-        /* --- Hero --- */
-        .hero {
-            padding: 80px 0;
-            text-align: center;
-        }
-        .hero-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 3.5rem;
-            margin: 0 0 16px;
-            color: var(--text);
-            line-height: 1.2;
-        }
-        .hero-sub {
-            color: var(--muted);
-            font-size: 1.25rem;
-            max-width: 800px;
-            margin: 0 auto 32px;
-        }
-        .hero-cta {
-            display: flex;
-            justify-content: center;
-            gap: 16px;
-        }
-        .search-controls {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin-top: 40px;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        .search-input {
-            flex: 1;
-            padding: 12px 20px;
-            border-radius: 10px;
-            border: 1px solid #e9ecef;
-            font-size: 1rem;
-            transition: border-color var(--transition);
-        }
-        .search-input:focus {
-            outline: none;
-            border-color: var(--accent);
-        }
-        .filters {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
-        .chip {
-            padding: 8px 16px;
-            border-radius: 50px;
-            background: #e9ecef;
-            border: 1px solid transparent;
-            color: var(--muted);
-            cursor: pointer;
-            font-weight: 500;
-            transition: var(--transition);
-            white-space: nowrap;
-        }
-        .chip:hover {
-            background: #dee2e6;
-        }
-        .chip.active {
-            background: rgba(0, 123, 255, 0.1);
-            color: var(--accent);
-            border-color: var(--accent);
-        }
+    /* --- Hero --- */
+    .hero { padding: 80px 0; text-align: center; }
+    .hero-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 3.5rem;
+        margin: 0 0 16px;
+        color: var(--text);
+        line-height: 1.2;
+    }
+    .hero-sub {
+        color: var(--muted);
+        font-size: 1.25rem;
+        max-width: 800px;
+        margin: 0 auto 32px;
+    }
+    .hero-cta { display: flex; justify-content: center; gap: 16px; }
+    .search-controls {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-top: 40px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .search-input {
+        flex: 1;
+        padding: 12px 20px;
+        border-radius: 10px;
+        border: 1px solid #e9ecef;
+        font-size: 1rem;
+        transition: border-color var(--transition);
+    }
+    .search-input:focus { outline: none; border-color: var(--accent); }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+    .chip {
+        padding: 8px 16px;
+        border-radius: 50px;
+        background: #e9ecef;
+        border: 1px solid transparent;
+        color: var(--muted);
+        cursor: pointer;
+        font-weight: 500;
+        transition: var(--transition);
+        white-space: nowrap;
+    }
+    .chip:hover { background: #dee2e6; }
+    .chip.active {
+        background: rgba(0, 123, 255, 0.1);
+        color: var(--accent);
+        border-color: var(--accent);
+    }
 
-        /* --- Products Grid --- */
-        .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 2.5rem;
-            margin: 48px 0 24px;
-            text-align: center;
-            color: var(--text);
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 32px;
-            margin-bottom: 48px;
-        }
-        .product {
-            background: var(--card-bg);
-            border-radius: var(--card-radius);
-            box-shadow: var(--shadow);
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            transition: transform 0.22s, box-shadow 0.22s;
-        }
-        .product:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
-        }
-        .product .media {
-            position: relative;
-            background: #f8f9fa;
-            width: 100%;
-            height: 300px; /* Uniform height for all images */
-            overflow: hidden;
-        }
-        .product .media img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain; /* This is the key change for aspect ratio */
-            object-position: center;
-            padding: 20px; /* Add some padding to prevent images from touching the edge */
-            transition: transform 0.3s ease;
-        }
-        .product:hover .media img {
-            transform: scale(1.05);
-        }
-        .product .body {
-            padding: 20px;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-        .product h3 {
-            margin: 0;
-            font-size: 1.2rem;
-            color: var(--text);
-            font-family: 'Playfair Display', serif;
-        }
-        .product h4 {
-            margin: 4px 0 0;
-            font-size: 0.875rem;
-            color: var(--muted);
-            font-weight: 400;
-        }
-        .price {
-            margin-top: 12px;
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: var(--accent);
-        }
-        .actions {
-            margin-top: auto;
-            display: flex;
-            gap: 10px;
-            padding-top: 16px;
-        }
-        .actions .btn {
-            flex: 1;
-            padding: 10px 12px;
-            font-size: 0.9rem;
-            text-align: center;
-        }
+    /* --- Products Grid --- */
+    .section-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        margin: 48px 0 24px;
+        text-align: center;
+        color: var(--text);
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 32px;
+        margin-bottom: 48px;
+    }
+    .product {
+        background: var(--card-bg);
+        border-radius: var(--card-radius);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.22s, box-shadow 0.22s;
+    }
+    .product:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+    .product .media {
+        position: relative;
+        background: #f8f9fa;
+        width: 100%;
+        height: 300px;
+        overflow: hidden;
+    }
+    .product .media img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        padding: 20px;
+        transition: transform 0.3s ease;
+    }
+    .product:hover .media img { transform: scale(1.05); }
+    .product .body {
+        padding: 20px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+    .product h3 { margin: 0; font-size: 1.2rem; color: var(--text); font-family: 'Playfair Display', serif; }
+    .product h4 { margin: 4px 0 0; font-size: 0.875rem; color: var(--muted); font-weight: 400; }
+    .price { margin-top: 12px; font-size: 1.1rem; font-weight: 700; color: var(--accent); }
+    .actions {
+        margin-top: auto;
+        display: flex;
+        gap: 10px;
+        padding-top: 16px;
+    }
+    .actions .btn { flex: 1; padding: 10px 12px; font-size: 0.9rem; text-align: center; }
 
-        /* Image Navigation */
-        .image-nav {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            width: 36px;
-            height: 36px;
-            background: rgba(0, 0, 0, 0.5);
-            border: none;
-            border-radius: 50%;
-            color: #fff;
-            font-size: 1rem;
-            cursor: pointer;
-            transition: background var(--transition);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 2;
-        }
-        .image-nav:hover {
-            background: rgba(0, 0, 0, 0.7);
-        }
-        .image-nav.prev {
-            left: 10px;
-        }
-        .image-nav.next {
-            right: 10px;
-        }
-        .image-indicator {
-            position: absolute;
-            bottom: 10px;
-            left: 0;
-            right: 0;
-            display: flex;
-            justify-content: center;
-            gap: 6px;
-            z-index: 2;
-        }
-        .indicator-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: rgba(255, 255, 255, 0.5);
-            transition: background var(--transition);
-        }
-        .indicator-dot.active {
-            background: rgba(255, 255, 255, 1);
-        }
+    /* Image Navigation */
+    .image-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 36px;
+        height: 36px;
+        background: rgba(0,0,0,0.5);
+        border: none;
+        border-radius: 50%;
+        color: #fff;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background var(--transition);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 2;
+    }
+    .image-nav:hover { background: rgba(0,0,0,0.7); }
+    .image-nav.prev { left: 10px; }
+    .image-nav.next { right: 10px; }
+    .image-indicator {
+        position: absolute;
+        bottom: 10px;
+        left: 0;
+        right: 0;
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        z-index: 2;
+    }
+    .indicator-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.5);
+        transition: background var(--transition);
+    }
+    .indicator-dot.active { background: rgba(255,255,255,1); }
 
-        /* --- Services --- */
-        .services-section {
-            padding: 60px 0;
-            text-align: center;
-        }
-        .services-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 2.5rem;
-            margin-bottom: 16px;
-            color: var(--text);
-        }
-        .services-list {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 24px;
-            margin-top: 32px;
-        }
-        .service-item {
-            background: var(--card-bg);
-            padding: 30px;
-            border-radius: var(--card-radius);
-            box-shadow: var(--shadow);
-            text-align: left;
-            max-width: 380px;
-        }
-        .service-item h4 {
-            font-size: 1.25rem;
-            color: var(--accent);
-            margin: 0 0 10px;
-            font-family: 'Playfair Display', serif;
-        }
-        .service-item p {
-            color: var(--muted);
-            line-height: 1.6;
-        }
+    /* --- Services --- */
+    .services-section { padding: 60px 0; text-align: center; }
+    .services-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        margin-bottom: 16px;
+        color: var(--text);
+    }
+    .services-list {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 24px;
+        margin-top: 32px;
+    }
+    .service-item {
+        background: var(--card-bg);
+        padding: 30px;
+        border-radius: var(--card-radius);
+        box-shadow: var(--shadow);
+        text-align: left;
+        max-width: 380px;
+    }
+    .service-item h4 {
+        font-size: 1.25rem;
+        color: var(--accent);
+        margin: 0 0 10px;
+        font-family: 'Playfair Display', serif;
+    }
+    .service-item p { color: var(--muted); line-height: 1.6; }
 
-        /* --- Footer --- */
-        footer {
-            padding: 30px 0;
-            text-align: center;
-            color: var(--muted);
-            border-top: 1px solid #e9ecef;
-            margin-top: 40px;
-        }
-        .footer-content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-        .footer-link {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color var(--transition);
-        }
-        .footer-link:hover {
-            color: var(--accent-hover);
-        }
+    /* =============================================
+       --- Customers Section (NEW) ---
+       ============================================= */
+    .customers-section {
+        padding: 60px 0 80px;
+        text-align: center;
+    }
+    .customers-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        margin-bottom: 8px;
+        color: var(--text);
+    }
+    .customers-subtitle {
+        color: var(--muted);
+        font-size: 1.05rem;
+        margin-bottom: 40px;
+    }
+    .customers-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 20px;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+    .customer-card {
+        background: var(--card-bg);
+        border-radius: 14px;
+        box-shadow: var(--shadow);
+        padding: 22px 20px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        transition: transform 0.22s, box-shadow 0.22s;
+        text-align: left;
+        border-left: 4px solid transparent;
+        animation: fadeSlideIn 0.5s ease both;
+    }
+    .customer-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 24px rgba(19, 41, 109, 0.14);
+        border-left-color: var(--accent);
+    }
+    .customer-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #e8edf8, #c9d4f0);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: 1.2rem;
+    }
+    .customer-name {
+        font-weight: 600;
+        font-size: 0.92rem;
+        color: var(--text);
+        line-height: 1.35;
+    }
 
-        @media (max-width: 768px) {
-            .hero-title {
-                font-size: 2.5rem;
-            }
-            .hero-sub {
-                font-size: 1rem;
-            }
-            .header-content {
-                flex-wrap: wrap;
-                justify-content: center;
-            }
-            nav, .header-cta {
-                display: none;
-            }
-            .search-controls {
-                flex-direction: column;
-                gap: 12px;
-            }
-            .filters {
-                justify-content: center;
-            }
-            .grid {
-                grid-template-columns: 1fr;
-            }
-            .footer-content {
-                flex-direction: column;
-            }
-            .image-nav {
-                width: 30px;
-                height: 30px;
-                font-size: 0.8rem;
-            }
-        }
-    </style>
+    /* Stagger animation delays */
+    .customer-card:nth-child(1)  { animation-delay: 0.05s; }
+    .customer-card:nth-child(2)  { animation-delay: 0.10s; }
+    .customer-card:nth-child(3)  { animation-delay: 0.15s; }
+    .customer-card:nth-child(4)  { animation-delay: 0.20s; }
+    .customer-card:nth-child(5)  { animation-delay: 0.25s; }
+    .customer-card:nth-child(6)  { animation-delay: 0.30s; }
+    .customer-card:nth-child(7)  { animation-delay: 0.35s; }
+    .customer-card:nth-child(8)  { animation-delay: 0.40s; }
+    .customer-card:nth-child(9)  { animation-delay: 0.45s; }
+    .customer-card:nth-child(10) { animation-delay: 0.50s; }
+    .customer-card:nth-child(11) { animation-delay: 0.55s; }
+    .customer-card:nth-child(12) { animation-delay: 0.60s; }
+
+    @keyframes fadeSlideIn {
+        from { opacity: 0; transform: translateY(16px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Trust badge strip */
+    .trust-strip {
+        margin-top: 44px;
+        background: var(--card-bg);
+        border-radius: 14px;
+        box-shadow: var(--shadow);
+        padding: 20px 32px;
+        display: inline-flex;
+        gap: 40px;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--text);
+        font-weight: 500;
+        font-size: 0.95rem;
+    }
+    .trust-item span.icon {
+        font-size: 1.4rem;
+    }
+
+    /* --- Footer --- */
+    footer {
+        padding: 30px 0;
+        text-align: center;
+        color: var(--muted);
+        border-top: 1px solid #e9ecef;
+        margin-top: 40px;
+    }
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .footer-link {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 500;
+        transition: color var(--transition);
+    }
+    .footer-link:hover { color: var(--accent-hover); }
+
+    @media (max-width: 768px) {
+        .hero-title { font-size: 2.5rem; }
+        .hero-sub { font-size: 1rem; }
+        .header-content { flex-wrap: wrap; justify-content: center; }
+        nav, .header-cta { display: none; }
+        .search-controls { flex-direction: column; gap: 12px; }
+        .filters { justify-content: center; }
+        .grid { grid-template-columns: 1fr; }
+        .footer-content { flex-direction: column; }
+        .image-nav { width: 30px; height: 30px; font-size: 0.8rem; }
+        .customers-grid { grid-template-columns: 1fr 1fr; }
+        .trust-strip { gap: 20px; }
+    }
+
+    @media (max-width: 480px) {
+        .customers-grid { grid-template-columns: 1fr; }
+    }
+</style>
+```
+
 </head>
 <body>
     <header>
         <div class="container header-content">
             <div class="brand">
                 <div class="logo"><img src="logo.jpg" alt="Dar Al Fakhar Logo"></div>
-                <div>
-                    <h1>DAR AL FAKHAR TAILORING L.L.C</h1>
-                </div>
+                <div><h1>DAR AL FAKHAR TAILORING L.L.C</h1></div>
             </div>
             <nav>
                 <a href="#products">Products</a>
                 <a href="#services">Services</a>
+                <a href="#customers">Customers</a>
             </nav>
             <div class="header-cta">
                 <a class="btn primary" href="https://wa.me/971501523584?text=Hello%20Dar%20Al%20Fakhar">WhatsApp</a>
@@ -446,530 +457,550 @@
         </div>
     </header>
 
-    <main class="container">
-        <section class="hero">
-            <h2 class="hero-title">Customized Tailoring for a Perfect Fit</h2>
-            <p class="hero-sub">We specialize in corporate, school, and traditional wear. Our services include custom embroidery, printing, and bulk packages, all with a fast turnaround. Explore our collections and discover the quality difference.</p>
-            <div class="hero-cta">
-                <a class="btn primary" href="#products">Explore Products</a>
-                <a class="btn ghost" href="#services">Our Services</a>
-            </div>
-
-            <div class="search-controls">
-                <input id="search" class="search-input" placeholder="Search for products (e.g. Rida, Blazer)" aria-label="Search products">
-                <div class="filters" id="filters">
-                    <div class="chip active" data-cat="all">All</div>
-                    <div class="chip" data-cat="uniform">Uniform</div>
-                    <div class="chip" data-cat="formal">Formal</div>
-                    <div class="chip" data-cat="traditional">Traditional</div>
-                    <div class="chip" data-cat="accessory">Accessories</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="products">
-            <h2 class="section-title">Our Products</h2>
-            <div class="grid" id="grid">
-                <article class="product" data-category="formal" data-images='["Pant.jpg"]' data-name="Pant" data-price="35dh – 45dh" data-desc="Formal, Informal">
-                    <div class="media">
-                        <img src="Pant.jpg" alt="Pant">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Pant</h3>
-                        <h4>Formal & Informal Styles</h4>
-                        <div class="price">35dh – 45dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Pant" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="formal" data-images='["Shirt.jpg","shirtc.jpg","ShirtB.jpg"]' data-name="Shirt" data-price="35dh – 55dh" data-desc="Formal, Informal">
-                    <div class="media">
-                        <img src="shirtc.jpg" alt="Shirt">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Shirt</h3>
-                        <h4>Formal & Informal Styles</h4>
-                        <div class="price">35dh – 55dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Shirt" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="formal" data-images='["https://xcdn.next.co.uk/common/items/default/default/itemimages/3_4Ratio/product/lge/T12415s5.jpg?im=Resize,width=750","https://content-management-files.canva.com/cdn-cgi/image/f=auto,q=70/2fdbd7ab-f378-4c63-8b21-c944ad2633fd/header_t-shirts2.jpg","tshirt1.jpg","tshirt2.jpg","tshirt3.jpg"]' data-name="T-Shirt" data-price="26dh – 53dh" data-desc="Round Neck, Polo">
-                    <div class="media">
-                        <img src="Tshirt.jpg" alt="T-Shirt">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>T-Shirt</h3>
-                        <h4>Round Neck & Polo Styles</h4>
-                        <div class="price">26dh – 53dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20T-Shirt" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="formal" data-images='["Cargo Pant.jpg","cargo1.jpg","cargo2.jpg"]' data-name="Cargo Pant" data-price="50dh – 100dh" data-desc="Cargo style pant with pockets">
-                    <div class="media">
-                        <img src="Cargo Pant.jpg" alt="Cargo Pant">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Cargo Pant</h3>
-                        <h4>Durable Cargo Style</h4>
-                        <div class="price">50dh – 100dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Cargo%20Pant" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="accessory" data-images='["Tie.jpg","Tie_2.jpg"]' data-name="Tie" data-price="15dh – 25dh" data-desc="Classic ties for formal wear">
-                    <div class="media">
-                        <img src="Tie.jpg" alt="Tie">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Tie</h3>
-                        <h4>Classic Formal Ties</h4>
-                        <div class="price">15dh – 25dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Tie" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="accessory" data-images='["caps.jpg","caps_2.jpg"]' data-name="Cap" data-price="10dh – 28dh" data-desc="Caps available in various colors">
-                    <div class="media">
-                        <img src="caps.jpg" alt="Cap">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Cap</h3>
-                        <h4>Available in Various Colors</h4>
-                        <div class="price">10dh – 28dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Cap" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="formal" data-images='["blazer.png","blazer1.jpg","blazer2.jpg"]' data-name="Blazer" data-price="200dh – 300dh" data-desc="Premium blazers for corporate look">
-                    <div class="media">
-                        <img src="" alt="Blazer">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Blazer</h3>
-                        <h4>Premium Corporate Look</h4>
-                        <div class="price">200dh – 300dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Blazer" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="uniform" data-images='["labour.jpg","labour_2.jpg"]' data-name="Labour Uniform" data-price="75dh – 150dh" data-desc="Durable workwear for labor staff">
-                    <div class="media">
-                        <img src="labour.jpg" alt="Labour Uniform">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Labour Uniform</h3>
-                        <h4>Durable & Hard-Wearing</h4>
-                        <div class="price">75dh – 150dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Labour%20Uniform" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="uniform" data-images='["school.jpg","school_2.jpg"]' data-name="School Uniform" data-price="30dh - 70dh" data-desc="Complete school uniform stitching">
-                    <div class="media">
-                        <img src="school.jpg" alt="School Uniform">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>School Uniform</h3>
-                        <h4>Complete Uniform Stitching</h4>
-                        <div class="price">30dh - 70dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20School%20Uniform" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="uniform" data-images='["Corporate.jpg","corporate_2.jpg"]' data-name="Corporate Uniform" data-price="75dh - 120dh" data-desc="Professional corporate uniform solutions">
-                    <div class="media">
-                        <img src="Corporate.jpg" alt="Corporate Uniform">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Corporate Uniform</h3>
-                        <h4>Professional & Tailored</h4>
-                        <div class="price">75dh - 120dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Corporate%20Uniform" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="traditional" data-images='["kurta saya fabric.jpg","kurta_2.jpg"]' data-name="Kurta Saya Izaar Fabric" data-price="130dh – 180dh" data-desc="Kurta Saya with Izaar fabric">
-                    <div class="media">
-                        <img src="kurta saya fabric.jpg" alt="Kurta">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Kurta Saya Izaar Fabric</h3>
-                        <h4>Classic Traditional Wear</h4>
-                        <div class="price">130dh – 180dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Kurta" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="traditional" data-images='["Color Kurta C.jpg","colorkurta_2.jpg"]' data-name="Color Kurta" data-price="40dh – 60dh" data-desc="Colorful kurta options">
-                    <div class="media">
-                        <img src="Color Kurta C.jpg" alt="Color Kurta">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Color Kurta</h3>
-                        <h4>Colorful Kurta Options</h4>
-                        <div class="price">40dh – 60dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Color%20Kurta" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="traditional" data-images='["Pehran.png","pehran_2.jpg"]' data-name="Pehran" data-price="40dh – 60dh" data-desc="Pehran traditional wear">
-                    <div class="media">
-                        <img src="Pehran.png" alt="Pehran">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Pehran</h3>
-                        <h4>Traditional Pehran Wear</h4>
-                        <div class="price">40dh – 60dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Pehran" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="traditional" data-images='["S.jpg","sherwani_2.jpg"]' data-name="Sherwani" data-price="150dh – 250dh" data-desc="Sherwani in premium fabrics">
-                    <div class="media">
-                        <img src="S.jpg" alt="Sherwani">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Sherwani</h3>
-                        <h4>Premium Fabrics</h4>
-                        <div class="price">150dh – 250dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Sherwani" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="traditional" data-images='["Rida.png","rida_2.jpg"]' data-name="Rida" data-price="70dh – 250dh" data-desc="Rida — modest traditional wear">
-                    <div class="media">
-                        <img src="Rida.png" alt="Rida">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Rida</h3>
-                        <h4>Modest Traditional Wear</h4>
-                        <div class="price">70dh – 250dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Rida" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="product" data-category="accessory" data-images='["Topi.png","topi_2.jpg"]' data-name="Topi" data-price="45dh – 60dh" data-desc="Topi caps in multiple designs">
-                    <div class="media">
-                        <img src="Topi.png" alt="Topi">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Topi</h3>
-                        <h4>Multiple Designs & Colors</h4>
-                        <div class="price">45dh – 60dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Topi" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-
-                   <article class="product" data-category="accessory" data-images='["safety1.jpg,"safety2.jpg"]' data-name="safety jacket" data-price="10dh – 40dh" data-desc="Safety Jacket">
-                    <div class="media">
-                        <img src="safety1.jpg" alt="Safety Jacket">
-                        <button class="image-nav prev">❮</button>
-                        <button class="image-nav next">❯</button>
-                        <div class="image-indicator">
-                            <div class="indicator-dot active"></div>
-                            <div class="indicator-dot"></div>
-                        </div>
-                    </div>
-                    <div class="body">
-                        <h3>Safety Jacket</h3>
-                        <div class="price">10dh - 40dh</div>
-                        <div class="actions">
-                            <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Topi" target="_blank">WhatsApp</a>
-                            <a class="btn ghost" href="tel:+971501523584">Call</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section id="services" class="services-section">
-            <h2 class="services-title">Custom Tailoring & Services</h2>
-            <div class="services-list">
-                <div class="service-item">
-                    <h4>Custom Orders</h4>
-                    <p>Bring your own fabric or choose from our extensive catalog. We create bespoke garments tailored to your exact measurements and style preferences.</p>
-                </div>
-                <div class="service-item">
-                    <h4>Embroidery & Printing</h4>
-                    <p>Personalize your uniforms and apparel with our professional embroidery, DTF printing, and sublimation services. Perfect for corporate logos and unique designs.</p>
-                </div>
-                <div class="service-item">
-                    <h4>Bulk & Corporate Packages</h4>
-                    <p>We handle large-volume orders for companies and schools, providing professional and consistent uniforms with fast turnaround times and competitive pricing.</p>
-                </div>
-            </div>
-        </section>
-        
-         <!--WHATS APP SHARE BUTTON STARTING -->
-    <a
-      href="https://wa.link/bc0rji"
-      class="float"
-      style="
-        position: fixed;
-        width: 30px;
-        height: 50px;
-        bottom: 20px;
-        right: 40px;
-        color: #fff;
-        border-radius: 50px;
-        text-align: center;
-        cursor: pointer;
-        box-shadow: 2px 2px 3px #999;
-      "
-    >
-      <img
-        src="https://trickuweb.com/whatsapp.png"
-        alt=""
-        height="60px"
-        width="60px"
-      />
-    </a>
-    <!-- WHATS APP SHARE BUTTON ENDING -->
-
-    </main>
-
-    <footer>
-        <div class="container footer-content">
-            <div style="color:var(--muted)">© 2025 Dar Al Fakhar Tailoring — All rights reserved</div>
-            <div><a href="https://wa.me/971501523584" class="footer-link">WhatsApp: +971 50 152 3584</a></div>
+```
+<main class="container">
+    <section class="hero">
+        <h2 class="hero-title">Customized Tailoring for a Perfect Fit</h2>
+        <p class="hero-sub">We specialize in corporate, school, and traditional wear. Our services include custom embroidery, printing, and bulk packages, all with a fast turnaround. Explore our collections and discover the quality difference.</p>
+        <div class="hero-cta">
+            <a class="btn primary" href="#products">Explore Products</a>
+            <a class="btn ghost" href="#services">Our Services</a>
         </div>
-    </footer>
-
-    <script>
-        // Data and Elements
-        const products = Array.from(document.querySelectorAll('.product'));
-        const chips = document.querySelectorAll('.chip');
-        const searchInput = document.getElementById('search');
-        const grid = document.getElementById('grid');
-
-        // Filter & Search Logic
-        function filterProducts() {
-            const activeCategory = document.querySelector('.chip.active').dataset.cat;
-            const query = searchInput.value.trim().toLowerCase();
-            
-            // Hide all products first to prevent flickering
-            products.forEach(p => p.style.display = 'none');
-
-            const filteredProducts = products.filter(p => {
-                const productCategory = p.dataset.category;
-                const productName = p.dataset.name.toLowerCase();
-                const matchesCategory = activeCategory === 'all' || productCategory === activeCategory;
-                const matchesSearch = query === '' || productName.includes(query);
-                return matchesCategory && matchesSearch;
-            });
-
-            // Show the filtered products
-            filteredProducts.forEach(p => p.style.display = 'flex');
-        }
-
-        chips.forEach(c => c.addEventListener('click', () => {
-            chips.forEach(chip => chip.classList.remove('active'));
-            c.classList.add('active');
-            filterProducts();
-        }));
-        searchInput.addEventListener('input', filterProducts);
         
-        // Image Navigation Logic
-        function initImageNavigation() {
-            products.forEach(product => {
-                const media = product.querySelector('.media');
-                const img = media.querySelector('img');
-                const prevBtn = media.querySelector('.prev');
-                const nextBtn = media.querySelector('.next');
-                const dots = media.querySelectorAll('.indicator-dot');
-                
-                const images = JSON.parse(product.dataset.images);
-                let currentIndex = 0;
-                
-                // Update image and indicators
-                function updateImage(index) {
-                    currentIndex = index;
-                    img.src = images[currentIndex];
-                    
-                    // Update dots
-                    dots.forEach((dot, i) => {
-                        dot.classList.toggle('active', i === currentIndex);
-                    });
-                    
-                    // Show/hide navigation buttons based on number of images
-                    if (images.length <= 1) {
-                        prevBtn.style.display = 'none';
-                        nextBtn.style.display = 'none';
-                    } else {
-                        prevBtn.style.display = 'flex';
-                        nextBtn.style.display = 'flex';
-                    }
-                }
-                
-                // Event listeners for navigation buttons
-                prevBtn.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    let newIndex = currentIndex - 1;
-                    if (newIndex < 0) newIndex = images.length - 1;
-                    updateImage(newIndex);
-                });
-                
-                nextBtn.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    let newIndex = currentIndex + 1;
-                    if (newIndex >= images.length) newIndex = 0;
-                    updateImage(newIndex);
-                });
-                
-                // Initialize with first image
-                updateImage(0);
-            });
-        }
-        
-        // Initial setup
+          <!-- =============================================
+         OUR CUSTOMERS SECTION
+         ============================================= -->
+    <section id="customers" class="customers-section">
+        <h2 class="customers-title">Our Customers</h2>
+        <p class="customers-subtitle">Trusted by leading companies, schools, and institutions across the UAE</p>
+
+        <div class="customers-grid">
+            <div class="customer-card">
+                <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp_7NkZ-TSprV7wVnMTBwqzWbYlaxJnHkYGg&s" alt="Girl in a jacket" width="60" height="60"></div>
+                <div class="customer-name">Naseem Perfumes</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">🏢</div>
+                <div class="customer-name">TASS Group</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">🏷️</div>
+                <div class="customer-name">Brand Hub</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">⚗️</div>
+                <div class="customer-name">Sun Petrochem</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">💡</div>
+                <div class="customer-name">PV Tech</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">⚙️</div>
+                <div class="customer-name">MRM — Master Rubber Manufacturing Co.</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">🔧</div>
+                <div class="customer-name">Profen Fabrication</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">⚓</div>
+                <div class="customer-name">Accurate Star Shipping</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">✂️</div>
+                <div class="customer-name">Roqan Saloon</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">🎓</div>
+                <div class="customer-name">Royal Academy Private School</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">📚</div>
+                <div class="customer-name">Bloomington Private School</div>
+            </div>
+            <div class="customer-card">
+                <div class="customer-icon">🚌</div>
+                <div class="customer-name">Yellow Bus Company</div>
+            </div>
+        </div>
+
+        <div class="trust-strip">
+            <div class="trust-item"><span class="icon">✅</span> 12+ Trusted Clients</div>
+            <div class="trust-item"><span class="icon">🏭</span> Corporate & Industrial</div>
+            <div class="trust-item"><span class="icon">🏫</span> Schools & Academies</div>
+            <div class="trust-item"><span class="icon">🚀</span> Fast Bulk Delivery</div>
+        </div>
+    </section>
+
+        <div class="search-controls">
+            <input id="search" class="search-input" placeholder="Search for products (e.g. Rida, Blazer)" aria-label="Search products">
+            <div class="filters" id="filters">
+                <div class="chip active" data-cat="all">All</div>
+                <div class="chip" data-cat="uniform">Uniform</div>
+                <div class="chip" data-cat="formal">Formal</div>
+                <div class="chip" data-cat="traditional">Traditional</div>
+                <div class="chip" data-cat="accessory">Accessories</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2 class="section-title">Our Products</h2>
+        <div class="grid" id="grid">
+            <article class="product" data-category="formal" data-images='["Pant.jpg"]' data-name="Pant" data-price="35dh – 45dh" data-desc="Formal, Informal">
+                <div class="media">
+                    <img src="Pant.jpg" alt="Pant">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator"><div class="indicator-dot active"></div></div>
+                </div>
+                <div class="body">
+                    <h3>Pant</h3>
+                    <h4>Formal & Informal Styles</h4>
+                    <div class="price">35dh – 45dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Pant" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="formal" data-images='["Shirt.jpg","shirtc.jpg","ShirtB.jpg"]' data-name="Shirt" data-price="35dh – 55dh" data-desc="Formal, Informal">
+                <div class="media">
+                    <img src="shirtc.jpg" alt="Shirt">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Shirt</h3>
+                    <h4>Formal & Informal Styles</h4>
+                    <div class="price">35dh – 55dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Shirt" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="formal" data-images='["tshirt1.jpg","tshirt2.jpg","tshirt3.jpg"]' data-name="T-Shirt" data-price="26dh – 53dh" data-desc="Round Neck, Polo">
+                <div class="media">
+                    <img src="Tshirt.jpg" alt="T-Shirt">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>T-Shirt</h3>
+                    <h4>Round Neck & Polo Styles</h4>
+                    <div class="price">26dh – 53dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20T-Shirt" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="formal" data-images='["Cargo Pant.jpg","cargo1.jpg","cargo2.jpg"]' data-name="Cargo Pant" data-price="50dh – 100dh" data-desc="Cargo style pant with pockets">
+                <div class="media">
+                    <img src="Cargo Pant.jpg" alt="Cargo Pant">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Cargo Pant</h3>
+                    <h4>Durable Cargo Style</h4>
+                    <div class="price">50dh – 100dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Cargo%20Pant" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="accessory" data-images='["Tie.jpg","Tie_2.jpg"]' data-name="Tie" data-price="15dh – 25dh" data-desc="Classic ties for formal wear">
+                <div class="media">
+                    <img src="Tie.jpg" alt="Tie">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Tie</h3>
+                    <h4>Classic Formal Ties</h4>
+                    <div class="price">15dh – 25dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Tie" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="accessory" data-images='["caps.jpg","caps_2.jpg"]' data-name="Cap" data-price="10dh – 28dh" data-desc="Caps available in various colors">
+                <div class="media">
+                    <img src="caps.jpg" alt="Cap">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Cap</h3>
+                    <h4>Available in Various Colors</h4>
+                    <div class="price">10dh – 28dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Cap" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="formal" data-images='["blazer.png","blazer1.jpg","blazer2.jpg"]' data-name="Blazer" data-price="200dh – 300dh" data-desc="Premium blazers for corporate look">
+                <div class="media">
+                    <img src="blazer.png" alt="Blazer">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Blazer</h3>
+                    <h4>Premium Corporate Look</h4>
+                    <div class="price">200dh – 300dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Blazer" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="uniform" data-images='["labour.jpg","labour_2.jpg"]' data-name="Labour Uniform" data-price="75dh – 150dh" data-desc="Durable workwear for labor staff">
+                <div class="media">
+                    <img src="labour.jpg" alt="Labour Uniform">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Labour Uniform</h3>
+                    <h4>Durable & Hard-Wearing</h4>
+                    <div class="price">75dh – 150dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Labour%20Uniform" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="uniform" data-images='["school.jpg","school_2.jpg"]' data-name="School Uniform" data-price="30dh - 70dh" data-desc="Complete school uniform stitching">
+                <div class="media">
+                    <img src="school.jpg" alt="School Uniform">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>School Uniform</h3>
+                    <h4>Complete Uniform Stitching</h4>
+                    <div class="price">30dh - 70dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20School%20Uniform" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="uniform" data-images='["Corporate.jpg","corporate_2.jpg"]' data-name="Corporate Uniform" data-price="75dh - 120dh" data-desc="Professional corporate uniform solutions">
+                <div class="media">
+                    <img src="Corporate.jpg" alt="Corporate Uniform">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Corporate Uniform</h3>
+                    <h4>Professional & Tailored</h4>
+                    <div class="price">75dh - 120dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Corporate%20Uniform" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="traditional" data-images='["kurta saya fabric.jpg","kurta_2.jpg"]' data-name="Kurta Saya Izaar Fabric" data-price="130dh – 180dh" data-desc="Kurta Saya with Izaar fabric">
+                <div class="media">
+                    <img src="kurta saya fabric.jpg" alt="Kurta">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Kurta Saya Izaar Fabric</h3>
+                    <h4>Classic Traditional Wear</h4>
+                    <div class="price">130dh – 180dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Kurta" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="traditional" data-images='["Color Kurta C.jpg","colorkurta_2.jpg"]' data-name="Color Kurta" data-price="40dh – 60dh" data-desc="Colorful kurta options">
+                <div class="media">
+                    <img src="Color Kurta C.jpg" alt="Color Kurta">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Color Kurta</h3>
+                    <h4>Colorful Kurta Options</h4>
+                    <div class="price">40dh – 60dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Color%20Kurta" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="traditional" data-images='["Pehran.png","pehran_2.jpg"]' data-name="Pehran" data-price="40dh – 60dh" data-desc="Pehran traditional wear">
+                <div class="media">
+                    <img src="Pehran.png" alt="Pehran">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Pehran</h3>
+                    <h4>Traditional Pehran Wear</h4>
+                    <div class="price">40dh – 60dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Pehran" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="traditional" data-images='["S.jpg","sherwani_2.jpg"]' data-name="Sherwani" data-price="150dh – 250dh" data-desc="Sherwani in premium fabrics">
+                <div class="media">
+                    <img src="S.jpg" alt="Sherwani">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Sherwani</h3>
+                    <h4>Premium Fabrics</h4>
+                    <div class="price">150dh – 250dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Sherwani" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="traditional" data-images='["Rida.png","rida_2.jpg"]' data-name="Rida" data-price="70dh – 250dh" data-desc="Rida — modest traditional wear">
+                <div class="media">
+                    <img src="Rida.png" alt="Rida">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Rida</h3>
+                    <h4>Modest Traditional Wear</h4>
+                    <div class="price">70dh – 250dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Rida" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="accessory" data-images='["Topi.png","topi_2.jpg"]' data-name="Topi" data-price="45dh – 60dh" data-desc="Topi caps in multiple designs">
+                <div class="media">
+                    <img src="Topi.png" alt="Topi">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Topi</h3>
+                    <h4>Multiple Designs & Colors</h4>
+                    <div class="price">45dh – 60dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Topi" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product" data-category="accessory" data-images='["safety1.jpg","safety2.jpg"]' data-name="Safety Jacket" data-price="10dh – 40dh" data-desc="Safety Jacket">
+                <div class="media">
+                    <img src="safety1.jpg" alt="Safety Jacket">
+                    <button class="image-nav prev">❮</button>
+                    <button class="image-nav next">❯</button>
+                    <div class="image-indicator">
+                        <div class="indicator-dot active"></div>
+                        <div class="indicator-dot"></div>
+                    </div>
+                </div>
+                <div class="body">
+                    <h3>Safety Jacket</h3>
+                    <h4>High-Visibility Workwear</h4>
+                    <div class="price">10dh – 40dh</div>
+                    <div class="actions">
+                        <a class="btn primary" href="https://wa.me/971501523584?text=Enquiry%20about%20Safety%20Jacket" target="_blank">WhatsApp</a>
+                        <a class="btn ghost" href="tel:+971501523584">Call</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <h2 class="services-title">Custom Tailoring & Services</h2>
+        <div class="services-list">
+            <div class="service-item">
+                <h4>Custom Orders</h4>
+                <p>Bring your own fabric or choose from our extensive catalog. We create bespoke garments tailored to your exact measurements and style preferences.</p>
+            </div>
+            <div class="service-item">
+                <h4>Embroidery & Printing</h4>
+                <p>Personalize your uniforms and apparel with our professional embroidery, DTF printing, and sublimation services. Perfect for corporate logos and unique designs.</p>
+            </div>
+            <div class="service-item">
+                <h4>Bulk & Corporate Packages</h4>
+                <p>We handle large-volume orders for companies and schools, providing professional and consistent uniforms with fast turnaround times and competitive pricing.</p>
+            </div>
+        </div>
+    </section>
+
+  
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a href="https://wa.link/bc0rji" class="float"
+        style="position:fixed;width:30px;height:50px;bottom:20px;right:40px;color:#fff;border-radius:50px;text-align:center;cursor:pointer;box-shadow:2px 2px 3px #999;">
+        <img src="https://trickuweb.com/whatsapp.png" alt="" height="60px" width="60px">
+    </a>
+</main>
+
+<footer>
+    <div class="container footer-content">
+        <div style="color:var(--muted)">© 2026 Dar Al Fakhar Tailoring — All rights reserved</div>
+        <div><a href="https://wa.me/971501523584" class="footer-link">WhatsApp: +971 50 152 3584</a></div>
+    </div>
+</footer>
+
+<script>
+    const products = Array.from(document.querySelectorAll('.product'));
+    const chips = document.querySelectorAll('.chip');
+    const searchInput = document.getElementById('search');
+
+    function filterProducts() {
+        const activeCategory = document.querySelector('.chip.active').dataset.cat;
+        const query = searchInput.value.trim().toLowerCase();
+        products.forEach(p => p.style.display = 'none');
+        products.filter(p => {
+            const matchesCategory = activeCategory === 'all' || p.dataset.category === activeCategory;
+            const matchesSearch = query === '' || p.dataset.name.toLowerCase().includes(query);
+            return matchesCategory && matchesSearch;
+        }).forEach(p => p.style.display = 'flex');
+    }
+
+    chips.forEach(c => c.addEventListener('click', () => {
+        chips.forEach(chip => chip.classList.remove('active'));
+        c.classList.add('active');
         filterProducts();
-        initImageNavigation();
-    </script>
+    }));
+    searchInput.addEventListener('input', filterProducts);
+
+    function initImageNavigation() {
+        products.forEach(product => {
+            const media = product.querySelector('.media');
+            const img = media.querySelector('img');
+            const prevBtn = media.querySelector('.prev');
+            const nextBtn = media.querySelector('.next');
+            const dots = media.querySelectorAll('.indicator-dot');
+            const images = JSON.parse(product.dataset.images);
+            let currentIndex = 0;
+
+            function updateImage(index) {
+                currentIndex = index;
+                img.src = images[currentIndex];
+                dots.forEach((dot, i) => dot.classList.toggle('active', i === currentIndex));
+                const show = images.length > 1;
+                prevBtn.style.display = show ? 'flex' : 'none';
+                nextBtn.style.display = show ? 'flex' : 'none';
+            }
+
+            prevBtn.addEventListener('click', e => {
+                e.stopPropagation();
+                updateImage((currentIndex - 1 + images.length) % images.length);
+            });
+            nextBtn.addEventListener('click', e => {
+                e.stopPropagation();
+                updateImage((currentIndex + 1) % images.length);
+            });
+
+            updateImage(0);
+        });
+    }
+
+    filterProducts();
+    initImageNavigation();
+</script>
+```
+
 </body>
 </html>
